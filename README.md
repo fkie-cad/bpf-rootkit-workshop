@@ -21,10 +21,10 @@ In the slides we mention two virtual machines.
 
 ### Memory Images and Symbols
 
-In the memory forensics part, there are multiple exercises where you have to analyze memory images. [Download](https://owncloud.fraunhofer.de/index.php/s/IeriGoh60FXVpd9)
+In the memory forensics part, there are multiple exercises where you have to analyze memory images. [Download](https://owncloud.fraunhofer.de/index.php/s/rkgQcqA6B1jW939)
 
 To analyze them with Volatility you also need the corresponding symbol files. [Download](https://owncloud.fraunhofer.de/index.php/s/the1K7tlAhvNkBb)
 
 ### Packet Captures
 
-Some exercises involve the analysis of pcap files. [Download](https://owncloud.fraunhofer.de/index.php/s/u5oG91ZP7HnUxJw)
+Some exercises involve the analysis of pcap files. [Download](https://owncloud.fraunhofer.de/index.php/s/9xuFrFtZNCmZCz8)
